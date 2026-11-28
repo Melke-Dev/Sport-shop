@@ -1,0 +1,11 @@
+{
+  "name": "sports-shop-cloud",
+  "version": "2.0.0",
+  "private": true,
+  "description": "የስፖርት ትጥቅ ሱቅ የሽያጭ ሲስተም — Vercel + Turso",
+  "engines": { "node": ">=20" },
+  "scripts": { "dev": "node dev.js" },
+  "dependencies": {
+    "@libsql/client": "0.14.0"
+  }
+}
