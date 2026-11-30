@@ -39,8 +39,8 @@
         <section class="auth-hero">
           <div class="auth-brand">${App.logo(44)}<span>${esc(App.state.shopName)}</span></div>
           <div>
-            <h1 class="auth-title">ማልያ፣ ጫማ፣<br>የስፖርት ትጥቅ።<br>ሽያጭዎ በአንድ ቦታ።</h1>
-            <ul class="auth-lines"><li>ከስልክ፣ ከታብሌት ወይም ከኮምፒውተር ይግቡ</li><li>ዳታ በደመና ላይ ስለሚቀመጥ አይጠፋም</li><li>ሪፖርቶችን በ PDF ያውርዱ</li></ul>
+            <h1 class="auth-title">TEN TAL<br>የስፖርት ትጥቅ መሸጫ</h1>
+            <ul class="auth-lines"><li>Dev. by Melke</li><li>+251941153291</li></ul>
           </div>
           <div class="auth-no" aria-hidden="true">10</div>
         </section>
